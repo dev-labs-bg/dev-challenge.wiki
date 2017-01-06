@@ -42,15 +42,15 @@ Tables:
 
 **tasks**
 
-id | title | description | disabled | created_at | updated_at
+id | disabled | created_at | updated_at
 
 **task_version**
 
-id | task_id | category_id | assessment_type_id ( Exam, Answer to a Question, Project ) | time_estimation | position | created_at | updated_at
+id | task_id | category_id | assessment_type_id | title | description | time_estimation | position | created_at | updated_at
 
 **todos**
 
-id | user_id | task_version_id | finished | reviewed | passed | active | assigned_time (we remove position from here)
+id | user_id | task_version_id | finished | reviewed | passed | active | assigned_time | position 
 
 **questions** ( read the explanatation if it's confusing )
 
