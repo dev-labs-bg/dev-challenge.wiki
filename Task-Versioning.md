@@ -64,9 +64,7 @@ Explanation:
 
 **tasks**
 
-The tasks table has only title and description fields - if they are changed, they change everywhere, we don't mind that.
-The disabled field is like a soft delete, that task won't be assignable to other users if it's disabled, but users that
-already have it assigned should do their todos.
+The tasks table has only a disabled field - if disabled is true, the task is locked for newly appointed users only, we don't mind that. The disabled field is like a soft delete, that task won't be assignable to other users if it's disabled, but users that already have it assigned should do their todos.
 
 **task_version**
 
