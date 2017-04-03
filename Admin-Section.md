@@ -80,7 +80,11 @@ A form appears depending on the **assessment type** you've chosen for the given 
   * Each exam has **one correct answer** and **three wrong answers**.
   * Each exam has an explanation field on why is this answer correct. We display the answer to the user after his submission because the point of the project is to educate the registrant as well, not only test his skills.
 
-After completing the form and saving, the task has a legit assessment and, if enabled, will be safely attached to new registrants who've chosen the same category. 
+After completing the form and saving, the task has a legit assessment and, if enabled, will be safely attached to new registrants who've chosen the same category.
+
+---
+
+Updating assessments is handled the same way updating tasks is. If an assessment for a given task is a micro project and 5 users are already working on it, changing the assessment won't affect their work. Only new users will receive the new version -> you could freely swap the whole exam of a task and it won't affect current users, they will have their old copy to complete.
 
 # Submissions
 
