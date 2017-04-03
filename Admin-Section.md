@@ -21,7 +21,7 @@ No game changers will happen if you create a category with a **Draft** status. S
 As far as deleting goes, only draft categories that have nothing assigned to them can be deleted. Published categories can be disabled, which means they won't be available for new registrants. They cannot be deleted though since there probably will be information in the database about previous registrants that have filled in their tasks on the given category.
 
 
-## Tasks
+# Tasks
 
 What is a **Task**?
 
@@ -56,3 +56,28 @@ This is done behind the scenes so you don't have to worry about it. This is a br
 So, to conclude, we've updated task number 4 in our system. A new user registers - he gets that tasks. Old users keep the previous one.
 
 Tasks cannot be deleted - they can be disabled. Once a task is disabled, it doesn't get assigned to **new users**. Old users will keep working on it.
+
+# Assessments
+
+What is an **Assessment**?
+
+An assessment is a exam / test at the end of the task. It's a way to confirm that the user has finished his task successfully.
+
+There are three assessment types:
+* Answer to a question - we give the user a question and he has to answer it, it's as simple as that.
+* Micro Project - we give the user a mini project to complete. He has to offer a repository.
+* Exam - we give multiple questions to the user A-B-C-D format. User passes if all of his answers are correct.
+
+As we discussed, the assessment **type** is chosen when you create the task. Afterwards, you need to create the assessment.
+
+Go to Admin -> Assessment Manager. You'll see a task dropdown. Select the task you wish to create an assessment for.
+
+A form appears depending on the **assessment type** you've chosen for the given task.
+
+* Answer to a question and Micro project have a description textarea. You'll only need to fill in the question / project that the user will have to complete at the end of his task.
+* Exam is a little bit more complicated.
+  * Each exam can have as many question as you need.
+  * Each exam has **one correct answer** and **three wrong answers**.
+  * Each exam has an explanation field on why is this answer correct. We display the answer to the user after his submission because the point of the project is to educate the registrant as well, not only test his skills.
+
+After completing the form and saving, the task has a legit assessment and, if enabled, will be safely attached to new registrants who've chosen the same category. 
