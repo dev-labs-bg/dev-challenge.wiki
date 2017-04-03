@@ -81,3 +81,17 @@ A form appears depending on the **assessment type** you've chosen for the given 
   * Each exam has an explanation field on why is this answer correct. We display the answer to the user after his submission because the point of the project is to educate the registrant as well, not only test his skills.
 
 After completing the form and saving, the task has a legit assessment and, if enabled, will be safely attached to new registrants who've chosen the same category. 
+
+# Submissions
+
+What is a **Submission**?
+
+A submission is the result of "Answer to a Question" or "Micro Project" assessment type of a single registrant. After a registrant completes his assignment, it's up to the admin to check and approve it.
+
+Go to Admin -> Submission Manager. Choose a category from the dropdown. All submissions from that category popup. Select a submission to view it's details.
+
+On the single submission screen, you'll see the question and the answer to it. Afterwards, it's up to you to Approve or Deny it.
+* Approving means the task is labeled successful. The registrants receives an email with congratulations.
+* Denying means the task is labeled unsuccessful. The user needs to do his assignment once again ( Be kind and don't do this often ).
+
+That's all there is to it.
