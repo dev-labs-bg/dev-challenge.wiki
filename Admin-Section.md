@@ -91,7 +91,27 @@ A submission is the result of "Answer to a Question" or "Micro Project" assessme
 Go to Admin -> Submission Manager. Choose a category from the dropdown. All submissions from that category popup. Select a submission to view it's details.
 
 On the single submission screen, you'll see the question and the answer to it. Afterwards, it's up to you to Approve or Deny it.
-* Approving means the task is labeled successful. The registrants receives an email with congratulations.
+* Approving means the task is labeled successful. The registrant receives an email with congratulations.
 * Denying means the task is labeled unsuccessful. The user needs to do his assignment once again ( Be kind and don't do this often ).
 
 That's all there is to it.
+
+# Bonuses
+
+The bonus section is where users gain extra experience points.
+
+Wait, what? Experience points?
+
+Yes, each task earns the user experience points. The experience points earned are 10 points x task_time_estimation + 2 points extra bonus if the task is finished on time. ( Kalo is a skinflint, that's why only 2 points bonus. )
+
+So this is pretty straightforward and doesn't require us to do a thing.
+
+BUT... users can gain extra experience points by submitting something extra:
+* Public Activity - has the person been a lecturer, does he write articles about the sphere he's interested in or has he helped someone / somewhere ( helping getting someone drunk **doesn't** count )
+* Stack Overflow Account - let's see his reputation.
+* Contributions - Has he contributed to an open source project.
+* Side Project - does he have a project, small or big, that he runs in his free time.
+
+It's the admin's job to reward users with extra experience points if they've submitted something of the kind in this section ( Admin -> Bonuses ).
+
+The maximum experience you could reward an user is 40. Don't worry, if you input more by mistake, the back end reverts it back to 40 ( I'm not saying the front end is unreliable... but thank God there's back end. )
