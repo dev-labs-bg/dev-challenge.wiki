@@ -39,6 +39,10 @@ Go to Admin -> Task Manager. To create a task, hit the Create Task button. There
 
 That is how you create a task.
 
+Reviewing tasks - on the same screen, we have a category dropdown. Once we choose a category from it, tasks from the same category will show up on the screen.
+
+If we wish to view / update a task, we click on it's title.
+
 Now let's examine a situation where you've created a category - Front End - and have assigned 5 tasks to that category. Two users have registered and chosen Front End as their category - all 5 tasks get assigned to them. All's good.
 
 But now we wish to update one of the tasks for some reason. We wish to add something extra to the description because we don't feel we're getting the value out of the task. Or we've figured the estimation is too low and users can't cope with it in time.
@@ -50,3 +54,5 @@ So when we're updating the task, the update will apply **only to new registered 
 This is done behind the scenes so you don't have to worry about it. This is a brief explanation on how the system works so you don't get confused while updating tasks.
 
 So, to conclude, we've updated task number 4 in our system. A new user registers - he gets that tasks. Old users keep the previous one.
+
+Tasks cannot be deleted - they can be disabled. Once a task is disabled, it doesn't get assigned to **new users**. Old users will keep working on it.
